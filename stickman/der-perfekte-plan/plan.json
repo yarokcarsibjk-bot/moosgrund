@@ -1,0 +1,156 @@
+{
+  "schema": "a6-reference-plan-v1",
+  "status": "approved storyboard 'Der perfekte Plan'; images not yet generated. After generating kurt-identity and cashier-identity, attach them additionally as identity inputs for every shot first frame.",
+  "images": [
+    {
+      "id": "kurt-identity",
+      "purpose": "character_reference",
+      "reference_inputs": [
+        {
+          "source": "package",
+          "asset_id": "shop-body",
+          "role": "style"
+        }
+      ],
+      "image_prompt": {
+        "style": "Two-dimensional A6 illustration: compact matte-black round heads connected by short black necks, small cream-white eye marks and a compact cream line mouth, simplified black mitten-like hands and thin black stick limbs, angular drawn contours and restrained cel shading. Warm amber light falls into deep plum shadows in a layered full-color illustrated setting. Not a glossy 3D toy, not a photoreal person.",
+        "cast": "Kurt, an adult man drawn as a lanky stick figure: compact matte-black round head, short connected black neck, small cream-white eye marks, compact cream line mouth, simplified black hands and thin black stick limbs. He wears an olive-green bomber jacket with ribbed cuffs and a front zip, dark charcoal trousers and black sneakers. Shown twice: once bare-headed, once wearing the mask. Over his round black head he wears a too-small mustard-yellow knitted ski mask stretched tight; the two eye holes have slipped slightly sideways, so the cream eye marks peek out at the edges, and the mouth hole sits crooked. Both arms hang naturally; hands empty; two distinct legs, grounded feet.",
+        "world": "Plain deep-plum studio backdrop with one warm amber side light. No props, no environment.",
+        "composition": "Portrait 9:16 identity sheet: two separated full-body views of Kurt side by side (left bare-headed front view, right masked three-quarter view), same scale and wardrobe, clear gap between them. Identity reference only, not a video opening frame.",
+        "constraints": "Copy only the reference's drawing and light grammar, not its orange hoodie, character or location. No text, letters, signage words, logos, captions or watermark anywhere. No extra limbs, no disconnected head or neck, no realistic fingers, no open speaking mouth, no speech bubbles."
+      }
+    },
+    {
+      "id": "cashier-identity",
+      "purpose": "character_reference",
+      "reference_inputs": [
+        {
+          "source": "package",
+          "asset_id": "cafe-detail",
+          "role": "style"
+        }
+      ],
+      "image_prompt": {
+        "style": "Two-dimensional A6 illustration: compact matte-black round heads connected by short black necks, small cream-white eye marks and a compact cream line mouth, simplified black mitten-like hands and thin black stick limbs, angular drawn contours and restrained cel shading. Warm amber light falls into deep plum shadows in a layered full-color illustrated setting. Not a glossy 3D toy, not a photoreal person.",
+        "cast": "An older cashier drawn as a stick figure: compact matte-black round head, short black neck, small cream-white eye marks behind thick round cream-rimmed glasses, compact cream line mouth, a small grey hair bun on top of the head, simplified black hands and limbs. She wears a petrol-teal store vest over a light grey shirt. Calm, unimpressed expression: eyelids half lowered, mouth a flat short line. Arms relaxed, hands empty.",
+        "world": "Plain deep-plum studio backdrop with one warm amber side light. No props, no environment.",
+        "composition": "Portrait 9:16 identity sheet: two separated views of the cashier (front full body, three-quarter half body), same scale and wardrobe, clear gap. Identity reference only, not a video opening frame.",
+        "constraints": "Copy only the reference's drawing and light grammar, not its orange hoodie, character or location. No text, letters, signage words, logos, captions or watermark anywhere. No extra limbs, no disconnected head or neck, no realistic fingers, no open speaking mouth, no speech bubbles."
+      }
+    },
+    {
+      "id": "s1-car-mask",
+      "purpose": "shot_first_frame",
+      "reference_inputs": [
+        {
+          "source": "package",
+          "asset_id": "apartment-style",
+          "role": "style"
+        }
+      ],
+      "image_prompt": {
+        "style": "Two-dimensional A6 illustration: compact matte-black round heads connected by short black necks, small cream-white eye marks and a compact cream line mouth, simplified black mitten-like hands and thin black stick limbs, angular drawn contours and restrained cel shading. Warm amber light falls into deep plum shadows in a layered full-color illustrated setting. Not a glossy 3D toy, not a photoreal person.",
+        "cast": "Kurt, an adult man drawn as a lanky stick figure: compact matte-black round head, short connected black neck, small cream-white eye marks, compact cream line mouth, simplified black hands and thin black stick limbs. He wears an olive-green bomber jacket with ribbed cuffs and a front zip, dark charcoal trousers and black sneakers. He sits in the driver's seat, still bare-headed, holding the rolled-up mustard-yellow knitted ski mask in both black hands just above his head, about to pull it on. An empty black sports bag lies on the passenger seat.",
+        "world": "Inside a dented dark-red 1990s hatchback parked at the edge of the petrol station: worn seats, a small rear-view mirror, rain streaks on the windscreen, the amber glow of the station canopy shining in through the glass.",
+        "composition": "Portrait 9:16 close shot from the passenger side: Kurt's head, shoulders and both hands fill the upper middle; the steering wheel at lower left; through the windscreen the blurred amber petrol station. One single image, not a multi-panel sheet.",
+        "constraints": "No text, letters, signage words, logos, captions or watermark anywhere. No extra limbs, no disconnected head or neck, no realistic fingers, no open speaking mouth, no speech bubbles. Copy only the reference's drawing and light grammar, not its orange hoodie, character or location."
+      },
+      "motion_prompt": "Kurt tugs the too-small mustard-yellow ski mask down over his round black head; it sticks, he yanks harder, it snaps into place with the eye holes slipping sideways. He blinks once through the crooked holes. Rain runs down the windscreen; very slow push-in. Silent, non-speaking actor, mouth stays a small still line. Quiet engine idle and rain only. No narration, no text."
+    },
+    {
+      "id": "s2-mirror",
+      "purpose": "shot_first_frame",
+      "reference_inputs": [
+        {
+          "source": "package",
+          "asset_id": "cafe-detail",
+          "role": "style"
+        }
+      ],
+      "image_prompt": {
+        "style": "Two-dimensional A6 illustration: compact matte-black round heads connected by short black necks, small cream-white eye marks and a compact cream line mouth, simplified black mitten-like hands and thin black stick limbs, angular drawn contours and restrained cel shading. Warm amber light falls into deep plum shadows in a layered full-color illustrated setting. Not a glossy 3D toy, not a photoreal person.",
+        "cast": "Kurt, an adult man drawn as a lanky stick figure: compact matte-black round head, short connected black neck, small cream-white eye marks, compact cream line mouth, simplified black hands and thin black stick limbs. He wears an olive-green bomber jacket with ribbed cuffs and a front zip, dark charcoal trousers and black sneakers. Over his round black head he wears a too-small mustard-yellow knitted ski mask stretched tight; the two eye holes have slipped slightly sideways, so the cream eye marks peek out at the edges, and the mouth hole sits crooked. He leans toward the rear-view mirror; his right hand is pushed into his right jacket pocket, the pocket fabric poking forward as if hiding a pistol.",
+        "world": "Inside a dented dark-red 1990s hatchback parked at the edge of the petrol station: worn seats, a small rear-view mirror, rain streaks on the windscreen, the amber glow of the station canopy shining in through the glass.",
+        "composition": "Portrait 9:16 shot over Kurt's shoulder: the rear-view mirror in the upper third shows his masked face reflected; his shoulder and pocket hand in the lower foreground. One single image.",
+        "constraints": "No text, letters, signage words, logos, captions or watermark anywhere. No extra limbs, no disconnected head or neck, no realistic fingers, no open speaking mouth, no speech bubbles. The pocket shape must not show a real weapon."
+      },
+      "motion_prompt": "Kurt narrows his eyes at his reflection in the rear-view mirror, jerks the pocket forward three times in a mock-threatening gesture, then gives himself one firm, satisfied nod. Camera holds still. Silent, non-speaking actor, mouth a small still line. Quiet indicator ticking. No narration, no text."
+    },
+    {
+      "id": "s3-door-bonk",
+      "purpose": "shot_first_frame",
+      "reference_inputs": [
+        {
+          "source": "package",
+          "asset_id": "shop-body",
+          "role": "style"
+        }
+      ],
+      "image_prompt": {
+        "style": "Two-dimensional A6 illustration: compact matte-black round heads connected by short black necks, small cream-white eye marks and a compact cream line mouth, simplified black mitten-like hands and thin black stick limbs, angular drawn contours and restrained cel shading. Warm amber light falls into deep plum shadows in a layered full-color illustrated setting. Not a glossy 3D toy, not a photoreal person.",
+        "cast": "Kurt, an adult man drawn as a lanky stick figure: compact matte-black round head, short connected black neck, small cream-white eye marks, compact cream line mouth, simplified black hands and thin black stick limbs. He wears an olive-green bomber jacket with ribbed cuffs and a front zip, dark charcoal trousers and black sneakers. Over his round black head he wears a too-small mustard-yellow knitted ski mask stretched tight; the two eye holes have slipped slightly sideways, so the cream eye marks peek out at the edges, and the mouth hole sits crooked. He strides determinedly toward the shop, mid-step, chest out, the empty black sports bag in his left hand.",
+        "world": "A small, lonely roadside petrol station at night in light rain: a flat canopy with warm amber lights, two old fuel pumps, a small glass-fronted shop with an automatic sliding glass door, wet asphalt reflecting amber light, deep plum night sky.",
+        "composition": "Portrait 9:16 medium-wide shot from the side: Kurt in the left half walking right toward the closed, glowing automatic sliding glass door on the right; full body visible, feet on wet asphalt with amber reflections. One single image.",
+        "constraints": "No text, letters, signage words, logos, captions or watermark anywhere. No extra limbs, no disconnected head or neck, no realistic fingers, no open speaking mouth, no speech bubbles. Copy only the reference's drawing and light grammar, not its orange hoodie, character or location."
+      },
+      "motion_prompt": "Kurt marches confidently to the automatic sliding door, but it stays shut; he walks face-first into the glass with a comic bonk, bounces back a small step and wobbles. The door remains closed. Camera static. Silent, non-speaking actor. Footsteps on wet asphalt, a dull glass thump. No narration, no text."
+    },
+    {
+      "id": "s4-finger-pocket",
+      "purpose": "shot_first_frame",
+      "reference_inputs": [
+        {
+          "source": "package",
+          "asset_id": "cafe-detail",
+          "role": "style"
+        }
+      ],
+      "image_prompt": {
+        "style": "Two-dimensional A6 illustration: compact matte-black round heads connected by short black necks, small cream-white eye marks and a compact cream line mouth, simplified black mitten-like hands and thin black stick limbs, angular drawn contours and restrained cel shading. Warm amber light falls into deep plum shadows in a layered full-color illustrated setting. Not a glossy 3D toy, not a photoreal person.",
+        "cast": "An older cashier drawn as a stick figure: compact matte-black round head, short black neck, small cream-white eye marks behind thick round cream-rimmed glasses, compact cream line mouth, a small grey hair bun on top of the head, simplified black hands and limbs. She wears a petrol-teal store vest over a light grey shirt. She stands behind the counter in the foreground, seen from behind her shoulder, face in three-quarter view. Opposite her: Kurt, an adult man drawn as a lanky stick figure: compact matte-black round head, short connected black neck, small cream-white eye marks, compact cream line mouth, simplified black hands and thin black stick limbs. He wears an olive-green bomber jacket with ribbed cuffs and a front zip, dark charcoal trousers and black sneakers. Over his round black head he wears a too-small mustard-yellow knitted ski mask stretched tight; the two eye holes have slipped slightly sideways, so the cream eye marks peek out at the edges, and the mouth hole sits crooked. He holds the empty black sports bag in his left hand and pushes his right jacket pocket forward toward her.",
+        "world": "Inside the narrow petrol-station shop at night: a worn wooden sales counter with an old cash register, a small red alarm button on the counter edge, snack racks of chip bags in plain unlabelled colored packets, a softly glowing drinks fridge, amber ceiling light and plum shadows; dark rainy windows behind.",
+        "composition": "Portrait 9:16 over-the-shoulder shot: the cashier's shoulder and glasses in the lower-left foreground, Kurt half body behind the counter in the upper middle, his pocket clearly readable at frame center. One single image.",
+        "constraints": "No text, letters, signage words, logos, captions or watermark anywhere. No extra limbs, no disconnected head or neck, no realistic fingers, no open speaking mouth, no speech bubbles. No real weapon anywhere."
+      },
+      "motion_prompt": "Kurt jabs his pocket forward menacingly; his single black index finger pokes straight out through a hole in the pocket fabric, clearly just a finger. He freezes. The cashier slowly raises one eyebrow behind her glasses and does nothing else. Gentle push-in on the finger. Both non-speaking, mouths still. Fridge hum only. No narration, no text."
+    },
+    {
+      "id": "s5-alarm-chips",
+      "purpose": "shot_first_frame",
+      "reference_inputs": [
+        {
+          "source": "package",
+          "asset_id": "cafe-detail",
+          "role": "style"
+        }
+      ],
+      "image_prompt": {
+        "style": "Two-dimensional A6 illustration: compact matte-black round heads connected by short black necks, small cream-white eye marks and a compact cream line mouth, simplified black mitten-like hands and thin black stick limbs, angular drawn contours and restrained cel shading. Warm amber light falls into deep plum shadows in a layered full-color illustrated setting. Not a glossy 3D toy, not a photoreal person.",
+        "cast": "An older cashier drawn as a stick figure: compact matte-black round head, short black neck, small cream-white eye marks behind thick round cream-rimmed glasses, compact cream line mouth, a small grey hair bun on top of the head, simplified black hands and limbs. She wears a petrol-teal store vest over a light grey shirt. Calm, her right index finger resting on the small red alarm button at the counter edge. Opposite her, Kurt, an adult man drawn as a lanky stick figure: compact matte-black round head, short connected black neck, small cream-white eye marks, compact cream line mouth, simplified black hands and thin black stick limbs. He wears an olive-green bomber jacket with ribbed cuffs and a front zip, dark charcoal trousers and black sneakers. Over his round black head he wears a too-small mustard-yellow knitted ski mask stretched tight; the two eye holes have slipped slightly sideways, so the cream eye marks peek out at the edges, and the mouth hole sits crooked. His finger still sticks out of the pocket hole; the empty sports bag lies on the counter.",
+        "world": "Inside the narrow petrol-station shop at night: a worn wooden sales counter with an old cash register, a small red alarm button on the counter edge, snack racks of chip bags in plain unlabelled colored packets, a softly glowing drinks fridge, amber ceiling light and plum shadows; dark rainy windows behind.",
+        "composition": "Portrait 9:16 reverse shot from behind Kurt's shoulder: the cashier facing camera in the upper middle, her hand on the red button clearly visible; the snack rack at the right edge within Kurt's reach. One single image.",
+        "constraints": "No text, letters, signage words, logos, captions or watermark anywhere. No extra limbs, no disconnected head or neck, no realistic fingers, no open speaking mouth, no speech bubbles. No real weapon anywhere."
+      },
+      "motion_prompt": "The cashier calmly presses the red button with one finger. Kurt flinches, panics, grabs one bag of chips from the rack beside him and sprints out of frame to the left, leaving his sports bag on the counter. The cashier stays perfectly still. Quick handheld follow. Non-speaking, mouths still. Button click, chip-bag rustle. No narration, no text."
+    },
+    {
+      "id": "s6-car-rolls",
+      "purpose": "shot_first_frame",
+      "reference_inputs": [
+        {
+          "source": "package",
+          "asset_id": "shop-body",
+          "role": "style"
+        }
+      ],
+      "image_prompt": {
+        "style": "Two-dimensional A6 illustration: compact matte-black round heads connected by short black necks, small cream-white eye marks and a compact cream line mouth, simplified black mitten-like hands and thin black stick limbs, angular drawn contours and restrained cel shading. Warm amber light falls into deep plum shadows in a layered full-color illustrated setting. Not a glossy 3D toy, not a photoreal person.",
+        "cast": "Kurt, an adult man drawn as a lanky stick figure: compact matte-black round head, short connected black neck, small cream-white eye marks, compact cream line mouth, simplified black hands and thin black stick limbs. He wears an olive-green bomber jacket with ribbed cuffs and a front zip, dark charcoal trousers and black sneakers. Over his round black head he wears a too-small mustard-yellow knitted ski mask stretched tight; the two eye holes have slipped slightly sideways, so the cream eye marks peek out at the edges, and the mouth hole sits crooked. Seen from behind and slightly to the side, he stands still holding one bag of chips in his right hand, shoulders dropped.",
+        "world": "A small, lonely roadside petrol station at night in light rain: a flat canopy with warm amber lights, two old fuel pumps, a small glass-fronted shop with an automatic sliding glass door, wet asphalt reflecting amber light, deep plum night sky. His dented dark-red 1990s hatchback, empty, with red tail lights glowing, sits a little ahead of him on the slight downhill exit road.",
+        "composition": "Portrait 9:16 wide shot: Kurt small in the lower-middle foreground, full body, the empty car beyond him on the road leading into the plum darkness, the amber canopy at the top. One single image.",
+        "constraints": "No text, letters, signage words, logos, captions or watermark anywhere. No extra limbs, no disconnected head or neck, no realistic fingers, no open speaking mouth, no speech bubbles. The car must be empty, nobody in the driver's seat."
+      },
+      "motion_prompt": "The empty red hatchback slowly rolls away down the road on its own, tail lights shrinking into the dark. Kurt watches, motionless, then his chip bag droops in his hand. A flickering blue light begins to wash over him from off-screen. Camera static. Silent, non-speaking actor. Tyres on gravel, distant siren rising. No narration, no text."
+    }
+  ]
+}
