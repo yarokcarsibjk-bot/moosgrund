@@ -31,12 +31,14 @@ button{font:700 16px "Alegreya Sans",sans-serif;min-height:44px;padding:0 22px;b
 #snd{right:calc(max(10px,env(safe-area-inset-right)) + 92px)}
 #info{display:none}
 .pad{position:fixed;inset:auto 0 0 0;display:flex;justify-content:space-between;align-items:flex-end;padding:0 max(14px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));pointer-events:none;z-index:3}
-.pad div{display:grid;gap:6px;pointer-events:auto}
-.pad .l{grid-template-columns:repeat(3,56px);grid-template-rows:46px 56px}
+.pad div{display:grid;gap:4px;pointer-events:auto}
+.pad .l{grid-template-columns:82px 64px 82px;grid-template-rows:58px 82px}
 .pad .l [data-k=up]{grid-column:2;grid-row:1}.pad .l [data-k=left]{grid-column:1;grid-row:2}.pad .l [data-k=down]{grid-column:2;grid-row:2}.pad .l [data-k=right]{grid-column:3;grid-row:2}
-.pad .r{grid-template-columns:repeat(2,62px);grid-template-rows:50px 62px}
-.pad .r [data-k=dash]{grid-column:1;grid-row:1}.pad .r [data-k=atk]{grid-column:1;grid-row:2}.pad .r [data-k=jump]{grid-column:2;grid-row:1/3;border-radius:36px}
-.pad button{min-width:0;width:100%;height:100%;padding:0;border-radius:18px;background:rgba(111,242,214,.07);color:rgba(228,243,238,.75);border:1.5px solid rgba(111,242,214,.28);font-size:15px;backdrop-filter:blur(2px)}
+.pad .r{grid-template-columns:84px 92px;grid-template-rows:66px 84px}
+.pad .r [data-k=dash]{grid-column:1;grid-row:1}.pad .r [data-k=atk]{grid-column:1;grid-row:2}.pad .r [data-k=jump]{grid-column:2;grid-row:1/3;border-radius:46px}
+.pad button{min-width:0;width:100%;height:100%;padding:0;border-radius:18px;background:rgba(111,242,214,.07);color:rgba(228,243,238,.75);border:1.5px solid rgba(111,242,214,.28);font-size:17px;font-weight:700;backdrop-filter:blur(2px)}
+.pad [data-k=left],.pad [data-k=right]{font-size:26px}.pad [data-k=jump]{font-size:19px}
+@media (max-height:340px){.pad .l{grid-template-columns:70px 56px 70px;grid-template-rows:50px 70px}.pad .r{grid-template-columns:72px 80px;grid-template-rows:56px 72px}}
 .pad button.on{background:rgba(111,242,214,.42)}
 @media (hover:hover) and (pointer:fine){.pad{display:none}}
 .rot{display:none;position:fixed;inset:0;z-index:9;background:#071215;place-items:center;text-align:center;padding:24px}
@@ -475,11 +477,13 @@ addEventListener('keydown',e=>{
   if(!K[k])Pr[k]=true;K[k]=true});
 addEventListener('keyup',e=>{const k=KM[e.code];if(k)K[k]=false});
 addEventListener('blur',()=>{if(state==='play')pause()});
-for(const btn of document.querySelectorAll('[data-k]')){const k=btn.dataset.k;
-  const on=e=>{e.preventDefault();btn.setPointerCapture?.(e.pointerId);K[k]=true;Pr[k]=true;btn.classList.add('on')};
-  const off=()=>{K[k]=false;btn.classList.remove('on')};
-  btn.addEventListener('pointerdown',on);['pointerup','pointercancel','lostpointercapture'].forEach(n=>btn.addEventListener(n,off));
-  btn.addEventListener('contextmenu',e=>e.preventDefault())}
+{const pad=document.getElementById('pad'),held=new Map(),btns=[...pad.querySelectorAll('[data-k]')];
+  const refresh=()=>{const act=new Set(held.values());for(const b of btns){const k=b.dataset.k,a=act.has(k);if(a&&!K[k])Pr[k]=true;K[k]=a;b.classList.toggle('on',a)}};
+  const keyAt=(x,y)=>{const el=document.elementFromPoint(x,y),b=el&&el.closest?el.closest('[data-k]'):null;return b&&pad.contains(b)?b.dataset.k:null};
+  pad.addEventListener('pointerdown',e=>{e.preventDefault();try{pad.setPointerCapture(e.pointerId)}catch(_){}held.set(e.pointerId,keyAt(e.clientX,e.clientY));refresh()});
+  pad.addEventListener('pointermove',e=>{if(!held.has(e.pointerId))return;const k=keyAt(e.clientX,e.clientY);if(k!==held.get(e.pointerId)){held.set(e.pointerId,k);refresh()}});
+  ['pointerup','pointercancel'].forEach(n=>pad.addEventListener(n,e=>{held.delete(e.pointerId);refresh()}));
+  pad.addEventListener('contextmenu',e=>e.preventDefault())}
 init();resize();requestAnimationFrame(loop);
 }
 </script>
